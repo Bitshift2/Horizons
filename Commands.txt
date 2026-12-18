@@ -1,0 +1,3 @@
+.\llamafile.exe -m .\Qwen3-8B-Q4_K_M.gguf -c 4096 -p "Hello! Let's start a conversation." -i (executes the service with a custom enterd prompt)
+.\Preprocessor.exe .\llamafile.exe -m .\Qwen3-8B-Q4_K_M.gguf -c 4096 -i (executes the service with premade prompt)
+Get-Content .\diagnostics.log -Wait -Encoding UTF8 (updates the diagnostics. File)
